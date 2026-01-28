@@ -1,0 +1,83 @@
+@import "flowbite/src/themes/default";
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}
+
+@plugin "flowbite/plugin";
+@source "../../node_modules/flowbite";
+
+@theme {
+    --color-arriere-0: #0F0F14;
+    --color-arriere-50: #f1f1f4;
+    --color-arriere-100: #e2e2e9;
+    --color-arriere-200: #c5c5d3;
+    --color-arriere-300: #a8a8bd;
+    --color-arriere-400: #8a8aa8;
+    --color-arriere-500: #6d6d92;
+    --color-arriere-600: #626283;
+    --color-arriere-700: #575775;
+    --color-arriere-800: #424257;
+    --color-arriere-900: #2c2c3a;
+    --color-arriere-950: #1b1b22;
+
+    --color-primaire-0: #D4AF37;
+    --color-primaire-50: #faf6eb;
+    --color-primaire-100: #f5eed6;
+    --color-primaire-200: #edddab;
+    --color-primaire-300: #e4cd81;
+    --color-primaire-400: #dbbc57;
+    --color-primaire-500: #d2ab2d;
+    --color-primaire-600: #bd9a29;
+    --color-primaire-700: #a88924;
+    --color-primaire-800: #7b651e;
+    --color-primaire-900: #514315;
+    --color-primaire-950: #2f270e;
+
+    --color-secondaire-0: #1C1F2A;
+    --color-secondaire-50: #f0f1f5;
+    --color-secondaire-100: #e1e3ea;
+    --color-secondaire-200: #c2c6d6;
+    --color-secondaire-300: #a3aac2;
+    --color-secondaire-400: #858dad;
+    --color-secondaire-500: #667199;
+    --color-secondaire-600: #5c668a;
+    --color-secondaire-700: #525a7a;
+    --color-secondaire-800: #3e445b;
+    --color-secondaire-900: #2a2e3c;
+    --color-secondaire-950: #191c24;
+
+    --color-pen-0: #F5F5F5;
+    --color-pen-50: #f2f2f2;
+    --color-pen-100: #e6e6e6;
+    --color-pen-200: #cccccc;
+    --color-pen-300: #b3b3b3;
+    --color-pen-400: #999999;
+    --color-pen-500: #808080;
+    --color-pen-600: #737373;
+    --color-pen-700: #666666;
+    --color-pen-800: #4d4d4d;
+    --color-pen-900: #333333;
+    --color-pen-950: #1f1f1f;
+
+    --color-cta-0: #B11226;
+    --color-cta-50: #fce9eb;
+    --color-cta-100: #f9d2d7;
+    --color-cta-200: #f6a2ad;
+    --color-cta-300: #f17484;
+    --color-cta-400: #ec465b;
+    --color-cta-500: #e71832;
+    --color-cta-600: #d0152d;
+    --color-cta-700: #b91328;
+    --color-cta-800: #881120;
+    --color-cta-900: #580e17;
+    --color-cta-950: #34090f;
+}
